@@ -204,7 +204,7 @@ export default function Home() {
           <div className="reveal mx-auto max-w-4xl border-2 border-[#ffd400] bg-[#0e0e12]">
             <div className="relative h-72 border-b-2 border-[#ffd400] bg-[#f7f1e3] md:h-96">
               <Image
-                src="/media/nominacion-wsa-2026.webp"
+                src="/media/nominacion-wsa-2026.png"
                 alt="Nominación WSA 2026 - Salento a la Mano"
                 fill
                 className="object-contain p-4"
@@ -214,7 +214,7 @@ export default function Home() {
             <div className="p-8 md:p-12">
               <div className="mb-6 inline-block bg-white p-3">
                 <Image
-                  src="/media/logo-wsa.jpg"
+                  src="/media/logo-wsa.svg"
                   alt="World Summit Awards"
                   width={424}
                   height={324}

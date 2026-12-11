@@ -52,7 +52,7 @@ export const metadata: Metadata = {
       "Arquitecto de Seguridad Enterprise nominado al WSA 2026 por salentoalamano.com.",
     images: [
       {
-        url: "/media/nominacion-wsa-2026.webp",
+        url: "/media/nominacion-wsa-2026.png",
         width: 1024,
         height: 1024,
         alt: "Nominación WSA 2026 - Salento a la Mano",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     title: "David Parra - WSA 2026 Nominee",
     description:
       "Arquitecto de Seguridad Enterprise nominado al WSA 2026 por salentoalamano.com.",
-    images: ["/media/nominacion-wsa-2026.webp"],
+    images: ["/media/nominacion-wsa-2026.png"],
   },
   robots: { index: true, follow: true },
 };
