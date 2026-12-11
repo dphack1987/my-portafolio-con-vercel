@@ -17,7 +17,6 @@ type Project = {
   link2Label?: string;
   award?: boolean;
   featured?: boolean;
-  construction?: boolean;
   image?: string;
   imageAlt?: string;
 };
@@ -36,8 +35,7 @@ const getProjects = (language: 'en' | 'es'): Project[] => [
           "📴 Modo offline total para Valle de Cocora (PWA)",
           "💬 Pedidos directos por WhatsApp + reseñas",
           "🌍 6 idiomas y multi-moneda (COP/USD/EUR)",
-          "🛡️ SEO defensivo contra desinformación",
-          "⚡ Despliegue continuo en Vercel"
+          "🛡️ SEO defensivo contra desinformación"
         ]
       : [
           "🏆 WSA 2026 NOMINEE",
@@ -45,14 +43,15 @@ const getProjects = (language: 'en' | 'es'): Project[] => [
           "📴 Full offline mode for Valle de Cocora (PWA)",
           "💬 Direct WhatsApp ordering + reviews",
           "🌍 6 languages and multi-currency (COP/USD/EUR)",
-          "🛡️ Defensive SEO against disinformation",
-          "⚡ Continuous deployment on Vercel"
+          "🛡️ Defensive SEO against disinformation"
         ],
     tools: ["React 18", "Vite", "TypeScript", "Leaflet", "PWA", "SEO"],
     tags: language === 'es'
       ? ["🏆 Joya del Portafolio", "WSA 2026", "Turismo Digital", "PWA"]
       : ["🏆 Portfolio Gem", "WSA 2026", "Digital Tourism", "PWA"],
     link: "https://www.salentoalamano.com",
+    link2: "/projects/salento-a-la-mano",
+    link2Label: language === 'es' ? "Ver Caso de Estudio" : "View Case Study",
     award: true,
     featured: true,
     image: "/media/logo-salentoalamano.com.webp",
@@ -71,7 +70,6 @@ const getProjects = (language: 'en' | 'es'): Project[] => [
           "⚡ Core Web Vitals optimizados",
           "💰 Motor de cotización con tarifas en JSON",
           "🤖 Chatbot IA 'Don Chucho' con fallback local",
-          "🚀 Deploy automático GitHub Actions → GitHub Pages",
           "🖼️ 480 imágenes optimizadas"
         ]
       : [
@@ -80,7 +78,6 @@ const getProjects = (language: 'en' | 'es'): Project[] => [
           "⚡ Optimized Core Web Vitals",
           "💰 Quote engine with JSON pricing",
           "🤖 'Don Chucho' AI chatbot with local fallback",
-          "🚀 GitHub Actions → GitHub Pages auto deploy",
           "🖼️ 480 optimized images"
         ],
     tools: ["HTML5", "CSS3", "JavaScript", "Schema.org", "GitHub Actions", "SEO"],
@@ -93,15 +90,15 @@ const getProjects = (language: 'en' | 'es'): Project[] => [
     id: 3,
     title: language === 'es' ? "Mapa Turístico del Quindío" : "Quindío Tourist Map",
     description: language === 'es'
-      ? "Plataforma programática que genera cientos de páginas turísticas por municipio con scripts Node: validación de datos maestros, generación de GeoJSON, sitemaps y verificación automática de canonicals. Arquitectura de internal linking documentada y headers de seguridad HSTS en Vercel."
-      : "Programmatic platform generating hundreds of municipality tourism pages via Node scripts: master data validation, GeoJSON generation, sitemaps and automatic canonical verification. Documented internal linking architecture and HSTS security headers on Vercel.",
+      ? "Plataforma programática que genera cientos de páginas turísticas por municipio con scripts Node: validación de datos maestros, generación de GeoJSON, sitemaps y verificación automática de canonicals. Arquitectura de internal linking documentada y headers de seguridad HSTS."
+      : "Programmatic platform generating hundreds of municipality tourism pages via Node scripts: master data validation, GeoJSON generation, sitemaps and automatic canonical verification. Documented internal linking architecture and HSTS security headers.",
     details: language === 'es'
       ? [
           "⚙️ Generador programático de páginas (pSEO)",
           "🗺️ GeoJSON + sitemaps generados por script",
           "✅ Validación de datos y canonicals automatizada",
           "🔗 Arquitectura de internal linking documentada",
-          "🔒 HSTS + X-Content-Type-Options en Vercel",
+          "🔒 Headers de seguridad HSTS + X-Content-Type-Options",
           "📄 Informes técnicos de SEO y diagnóstico GSC"
         ]
       : [
@@ -109,10 +106,10 @@ const getProjects = (language: 'en' | 'es'): Project[] => [
           "🗺️ Script-generated GeoJSON + sitemaps",
           "✅ Automated data and canonical validation",
           "🔗 Documented internal linking architecture",
-          "🔒 HSTS + X-Content-Type-Options on Vercel",
+          "🔒 HSTS + X-Content-Type-Options security headers",
           "📄 Technical SEO and GSC diagnostic reports"
         ],
-    tools: ["Node.js", "JavaScript", "GeoJSON", "SEO Técnico", "Vercel", "Scripts"],
+    tools: ["Node.js", "JavaScript", "GeoJSON", "SEO Técnico", "Scripts"],
     tags: language === 'es'
       ? ["pSEO", "Arquitectura", "Automatización", "SEO"]
       : ["pSEO", "Architecture", "Automation", "SEO"],
@@ -176,65 +173,63 @@ const getProjects = (language: 'en' | 'es'): Project[] => [
   },
   {
     id: 6,
-    title: language === 'es' ? "Ciberseguridad - Ataque y Defensa" : "Cybersecurity - Attack & Defense",
+    title: language === 'es' ? "ApexStrike - Framework de Pentesting" : "ApexStrike - Pentesting Framework",
     description: language === 'es'
-      ? "Dúo de herramientas propias: ApexStrike (framework de pentesting con escaneo de puertos, análisis web/API/IoT, motor de exploits y automatización CI/CD, licencia MIT) y Zenythos Sword (framework de threat intelligence con integración SIEM, alertas con ML, dashboards en tiempo real y respuesta a incidentes)."
-      : "Own tool duo: ApexStrike (pentesting framework with port scanning, web/API/IoT analysis, exploit engine and CI/CD automation, MIT license) and Zenythos Sword (threat intelligence framework with SIEM integration, ML alerts, real-time dashboards and incident response).",
+      ? "Framework profesional de pentesting con escaneo de puertos, análisis web/API/IoT, motor de exploits y automatización CI/CD. Diseñado para evaluación ofensiva automatizada con integración de herramientas de seguridad estándar y generación de reportes de vulnerabilidades. Licencia MIT con documentación bilingüe."
+      : "Professional pentesting framework with port scanning, web/API/IoT analysis, exploit engine and CI/CD automation. Designed for automated offensive security assessment with standard security tool integration and vulnerability report generation. MIT license with bilingual documentation.",
     details: language === 'es'
       ? [
-          "🛡️ ApexStrike: pentesting web, API e IoT",
+          "🛡️ Pentesting web, API e IoT automatizado",
           "🔍 Escaneo de puertos y motor de exploits",
           "⚙️ Automatización con CI/CD y escaneo continuo",
-          "⚔️ Zenythos Sword: threat intelligence en tiempo real",
-          "🔗 Integración SIEM (Wazuh, Splunk) y alertas ML",
-          "🔬 Forense digital, log analysis y respuesta a incidentes",
+          "📊 Generación de reportes de vulnerabilidades",
+          "🔧 Integración con Nmap, Metasploit y Burpsuite",
           "📜 Licencia MIT + documentación bilingüe"
         ]
       : [
-          "🛡️ ApexStrike: web, API and IoT pentesting",
+          "🛡️ Automated web, API and IoT pentesting",
           "🔍 Port scanning and exploit engine",
           "⚙️ CI/CD automation and continuous scanning",
-          "⚔️ Zenythos Sword: real-time threat intelligence",
-          "🔗 SIEM integration (Wazuh, Splunk) + ML alerts",
-          "🔬 Digital forensics, log analysis and incident response",
+          "📊 Vulnerability report generation",
+          "🔧 Integration with Nmap, Metasploit and Burpsuite",
           "📜 MIT license + bilingual documentation"
         ],
-    tools: ["Python", "OWASP", "SIEM", "Threat Intelligence", "Pentesting", "ML"],
+    tools: ["Python", "OWASP", "Nmap", "Metasploit", "Burpsuite", "Pentesting"],
     tags: language === 'es'
-      ? ["Ataque", "Defensa", "Pentesting", "Threat Intel"]
-      : ["Offense", "Defense", "Pentesting", "Threat Intel"],
+      ? ["Ataque", "Pentesting", "OWASP", "Framework"]
+      : ["Offense", "Pentesting", "OWASP", "Framework"],
     link: "https://github.com/dphack1987/ApexStrike",
-    link2: "https://github.com/dphack1987/zenythos-sword",
-    link2Label: "Zenythos Sword",
   },
   {
     id: 7,
-    title: language === 'es' ? "Antidron System - Detección y Neutralización" : "Antidron System - Detection & Neutralization",
+    title: language === 'es' ? "Zenythos Sword - Threat Intelligence" : "Zenythos Sword - Threat Intelligence",
     description: language === 'es'
-      ? "Sistema de detección y neutralización de drones: integración hardware/software con microcontroladores, sensores electrónicos y comunicación RF. Desarrollo en Python para control de sensores y actuadores, con aplicaciones en seguridad física y defensa. Investigación activa (última actualización 2026)."
-      : "Drone detection and neutralization system: hardware/software integration with microcontrollers, electronic sensors and RF communication. Python development for sensor and actuator control, with physical security and defense applications. Active research (last update 2026).",
+      ? "Framework de threat intelligence con integración SIEM, alertas con Machine Learning, dashboards en tiempo real y respuesta a incidentes automatizada. Proporciona monitoreo continuo de amenazas, correlación de eventos y forense digital con integración en Wazuh, Splunk y TheHive."
+      : "Threat intelligence framework with SIEM integration, ML-powered alerts, real-time dashboards and automated incident response. Provides continuous threat monitoring, event correlation and digital forensics with integration in Wazuh, Splunk and TheHive.",
     details: language === 'es'
       ? [
-          "🎯 Detección y tracking de drones en tiempo real",
-          "⚡ Neutralización automatizada con señales RF",
-          "🔌 Integración hardware/software con microcontroladores",
-          "🐍 Python para control de sensores y actuadores",
-          "📡 Comunicación RF y protocolos inalámbricos",
-          "🛡️ Aplicaciones en seguridad física y defensa"
+          "⚔️ Threat intelligence en tiempo real",
+          "🔗 Integración SIEM (Wazuh, Splunk, TheHive)",
+          "🤖 Alertas con Machine Learning",
+          "📊 Dashboards interactivos de monitoreo",
+          "🔬 Forense digital y log analysis",
+          "🚀 Respuesta a incidentes automatizada",
+          "📈 Correlación de eventos y detección de anomalías"
         ]
       : [
-          "🎯 Real-time drone detection and tracking",
-          "⚡ Automated neutralization with RF signals",
-          "🔌 Hardware/software integration with microcontrollers",
-          "🐍 Python for sensor and actuator control",
-          "📡 RF communication and wireless protocols",
-          "🛡️ Physical security and defense applications"
+          "⚔️ Real-time threat intelligence",
+          "🔗 SIEM integration (Wazuh, Splunk, TheHive)",
+          "🤖 ML-powered alerts",
+          "📊 Interactive monitoring dashboards",
+          "🔬 Digital forensics and log analysis",
+          "🚀 Automated incident response",
+          "📈 Event correlation and anomaly detection"
         ],
-    tools: ["Python", "Electronics", "Microcontrollers", "RF Systems", "IoT", "Sensors"],
+    tools: ["Python", "SIEM", "Threat Intelligence", "ML", "MISP", "OpenCTI", "Wazuh"],
     tags: language === 'es'
-      ? ["IoT", "Hardware", "Python", "Seguridad Física"]
-      : ["IoT", "Hardware", "Python", "Physical Security"],
-    link: "https://github.com/dphack1987/antidron",
+      ? ["Defensa", "Threat Intel", "SIEM", "ML"]
+      : ["Defense", "Threat Intel", "SIEM", "ML"],
+    link: "https://github.com/dphack1987/zenythos-sword",
   },
 ];
 
@@ -250,7 +245,7 @@ export default function Projects() {
             aria-hidden="true"
             className="pointer-events-none absolute -top-10 right-0 select-none font-display text-[9rem] leading-none text-white/[0.04] md:text-[12rem]"
           >
-            04
+            06
           </span>
           <p className="eyebrow">{"// "}{t('nav.projects')}</p>
           <h2 className="display-hover relative mt-3 font-display text-5xl uppercase leading-none tracking-tight text-white md:text-7xl">
@@ -263,18 +258,18 @@ export default function Projects() {
           {projects.map((project) => (
             <Card
               key={project.id}
-              className={`reveal flex flex-col rounded-none border-2 bg-[#0e0e12] p-6 transition-all hover:-translate-y-1 ${
+              className={`reveal flex flex-col rounded-none border-2 bg-[#0e0e12] p-5 transition-all hover:-translate-y-1 ${
                 project.featured
                   ? 'border-[#ffd400] bg-gradient-to-br from-[#1c1705] to-[#0e0e12] md:col-span-2'
                   : project.award
                     ? 'border-[#ffd400]'
                     : 'border-zinc-800 hover:border-[#ffd400]'
-              } ${project.construction ? 'border-zinc-700 opacity-90' : ''}`}
+              }`}
             >
               {project.image && (
                 <div
-                  className={`relative mb-5 border border-zinc-800 bg-[#f7f1e3] ${
-                    project.featured ? 'h-56' : 'h-40'
+                  className={`relative mb-3 border border-zinc-800 bg-[#f7f1e3] ${
+                    project.featured ? 'h-48' : 'h-36'
                   }`}
                 >
                   <Image
@@ -282,11 +277,13 @@ export default function Projects() {
                     alt={project.imageAlt ?? project.title}
                     fill
                     className="object-contain p-3"
+                    loading="lazy"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                 </div>
               )}
 
-              <div className="mb-3 flex flex-wrap gap-2">
+              <div className="mb-1.5 flex flex-wrap gap-2">
                 {project.featured && (
                   <span className="bg-[#ffd400] px-3 py-1 font-mono text-[11px] font-black uppercase tracking-widest text-black">
                     {t('projects.star')}
@@ -295,11 +292,6 @@ export default function Projects() {
                 {project.award && !project.featured && (
                   <span className="border border-[#ffd400] px-3 py-1 font-mono text-[11px] font-black uppercase tracking-widest text-[#ffd400]">
                     {t('projects.award')}
-                  </span>
-                )}
-                {project.construction && (
-                  <span className="border border-zinc-600 px-3 py-1 font-mono text-[11px] font-black uppercase tracking-widest text-zinc-400">
-                    🚧 {language === 'es' ? 'En Construcción' : 'Under Construction'}
                   </span>
                 )}
               </div>
@@ -312,16 +304,16 @@ export default function Projects() {
                 {project.title}
               </h3>
 
-              <p className="mt-3 text-sm leading-relaxed text-zinc-400">
+              <p className="mt-1.5 text-sm leading-relaxed text-zinc-400">
                 {project.description}
               </p>
 
-              <div className="mt-auto space-y-5 pt-6">
+              <div className="mt-auto space-y-2.5 pt-3">
                 <div>
-                  <h4 className="mb-2 font-mono text-[11px] font-bold uppercase tracking-widest text-[#ffd400]">
+                  <h4 className="mb-1 font-mono text-[11px] font-bold uppercase tracking-widest text-[#ffd400]">
                     {t('projects.keyFeatures')}
                   </h4>
-                  <ul className="space-y-1 text-sm text-zinc-400">
+                  <ul className="space-y-0.25 text-sm text-zinc-400">
                     {project.details.map((detail, index) => (
                       <li key={index} className="flex gap-2">
                         <span className="text-[#ffd400]">▸</span>
@@ -332,7 +324,7 @@ export default function Projects() {
                 </div>
 
                 <div>
-                  <h4 className="mb-2 font-mono text-[11px] font-bold uppercase tracking-widest text-[#ffd400]">
+                  <h4 className="mb-1 font-mono text-[11px] font-bold uppercase tracking-widest text-[#ffd400]">
                     {t('projects.toolsUsed')}
                   </h4>
                   <div className="flex flex-wrap gap-2">
@@ -358,12 +350,12 @@ export default function Projects() {
                   ))}
                 </div>
 
-                <div className="space-y-2">
+                <div className="space-y-1.5">
                   <Button
                     asChild
-                    className="h-12 w-full rounded-none border-2 border-[#ffd400] bg-transparent text-xs font-black uppercase tracking-widest text-[#ffd400] transition-all hover:bg-[#ffd400] hover:text-black"
+                    className="h-12 w-full rounded-none border-2 border-[#ffd400] bg-transparent text-xs font-black uppercase tracking-widest text-[#ffd400] transition-all hover:bg-[#ffd400] hover:text-black focus:outline-none focus:ring-2 focus:ring-[#ffd400] focus:ring-offset-2 focus:ring-offset-black"
                   >
-                    <a href={project.link} target="_blank" rel="noopener noreferrer">
+                    <a href={project.link} target="_blank" rel="noopener noreferrer" aria-label={`${t('projects.viewProject')}: ${project.title}`}>
                       {t('projects.viewProject')} →
                     </a>
                   </Button>
@@ -371,9 +363,9 @@ export default function Projects() {
                     <Button
                       asChild
                       variant="outline"
-                      className="h-11 w-full rounded-none border border-zinc-600 bg-transparent text-xs font-black uppercase tracking-widest text-zinc-300 transition-all hover:border-[#ffd400] hover:text-[#ffd400]"
+                      className="h-11 w-full rounded-none border border-zinc-600 bg-transparent text-xs font-black uppercase tracking-widest text-zinc-300 transition-all hover:border-[#ffd400] hover:text-[#ffd400] focus:outline-none focus:ring-2 focus:ring-[#ffd400] focus:ring-offset-2 focus:ring-offset-black"
                     >
-                      <a href={project.link2} target="_blank" rel="noopener noreferrer">
+                      <a href={project.link2} target="_blank" rel="noopener noreferrer" aria-label={`${project.link2Label}: ${project.title}`}>
                         {project.link2Label} →
                       </a>
                     </Button>
